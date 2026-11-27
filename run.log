@@ -1,0 +1,329 @@
+2026-11-27T10:01:13+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:01:13+00:00 [INFO] service already active
+2026-11-27T10:01:13+00:00 [INFO] END result=OK
+2026-11-27T10:23:21+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:23:21+00:00 [INFO] service already active
+2026-11-27T10:23:21+00:00 [INFO] END result=OK
+2026-11-27T10:23:25+00:00 [INFO] START db=pm07_v06
+● mariadb.service - MariaDB 10.6.23 database server
+     Loaded: loaded (/lib/systemd/system/mariadb.service; enabled; vendor preset: enabled)
+     Active: active (running) since Fri 2026-11-27 10:23:29 UTC; 62ms ago
+       Docs: man:mariadbd(8)
+             https://mariadb.com/kb/en/library/systemd/
+    Process: 1352 ExecStartPre=/usr/bin/install -m 755 -o mysql -g root -d /var/run/mysqld (code=exited, status=0/SUCCESS)
+    Process: 1353 ExecStartPre=/bin/sh -c systemctl unset-environment _WSREP_START_POSITION (code=exited, status=0/SUCCESS)
+    Process: 1355 ExecStartPre=/bin/sh -c [ ! -e /usr/bin/galera_recovery ] && VAR= ||   VAR=`/usr/bin/galera_recovery`; [ $? -eq 0 ]   && systemctl set-environment _WSREP_START_POSITION=$VAR || exit 1 (code=exited, status=0/SUCCESS)
+    Process: 1396 ExecStartPost=/bin/sh -c systemctl unset-environment _WSREP_START_POSITION (code=exited, status=0/SUCCESS)
+    Process: 1398 ExecStartPost=/etc/mysql/debian-start (code=exited, status=0/SUCCESS)
+   Main PID: 1385 (mariadbd)
+     Status: "Taking your SQL requests now..."
+      Tasks: 15 (limit: 14625)
+     Memory: 61.2M
+        CPU: 768ms
+     CGroup: /system.slice/mariadb.service
+             ├─1385 /usr/sbin/mariadbd
+             ├─1399 /bin/bash /etc/mysql/debian-start
+             ├─1403 /usr/bin/mysql_upgrade --defaults-extra-file=/etc/mysql/debian.cnf --version-check
+             ├─1404 grep -E -v "^(1|@had|ERROR (1051|1054|1060|1061|1146|1347|1348))"
+             ├─1405 logger -p daemon warn -i -t/etc/mysql/debian-start
+             └─1407 sh -c "'/usr/bin/mariadb' --no-defaults --help 2>&1 > /dev/null "
+
+Nov 27 10:23:28 pm07v06 mariadbd[1385]: 2026-11-27 10:23:28 0 [Note] InnoDB: 10.6.23 started; log sequence number 80209; transaction id 96
+Nov 27 10:23:28 pm07v06 mariadbd[1385]: 2026-11-27 10:23:28 0 [Note] Plugin 'FEEDBACK' is disabled.
+Nov 27 10:23:28 pm07v06 mariadbd[1385]: 2026-11-27 10:23:28 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+Nov 27 10:23:28 pm07v06 mariadbd[1385]: 2026-11-27 10:23:28 0 [Warning] You need to use --log-bin to make --expire-logs-days or --binlog-expire-logs-seconds work.
+Nov 27 10:23:28 pm07v06 mariadbd[1385]: 2026-11-27 10:23:28 0 [Note] Server socket created on IP: '0.0.0.0'.
+Nov 27 10:23:28 pm07v06 mariadbd[1385]: 2026-11-27 10:23:28 0 [Note] /usr/sbin/mariadbd: ready for connections.
+Nov 27 10:23:28 pm07v06 mariadbd[1385]: Version: '10.6.23-MariaDB-0ubuntu0.22.04.1'  socket: '/run/mysqld/mysqld.sock'  port: 3306  Ubuntu 22.04
+Nov 27 10:23:29 pm07v06 mariadbd[1385]: 2026-11-27 10:23:29 0 [Note] InnoDB: Buffer pool(s) load completed at 261127 10:23:29
+Nov 27 10:23:29 pm07v06 systemd[1]: Started MariaDB 10.6.23 database server.
+Nov 27 10:23:29 pm07v06 /etc/mysql/debian-start[1400]: Upgrading MySQL tables if necessary.
+2026-11-27T10:23:29+00:00 [INFO] service started
+2026-11-27T10:23:29+00:00 [INFO] END result=OK
+2026-11-27T10:25:26+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:25:26+00:00 [INFO] service already active
+2026-11-27T10:25:26+00:00 [INFO] END result=OK
+2026-11-27T10:25:29+00:00 [INFO] START db=pm07_v06
+● mariadb.service - MariaDB 10.6.23 database server
+     Loaded: loaded (/lib/systemd/system/mariadb.service; enabled; vendor preset: enabled)
+     Active: active (running) since Fri 2026-11-27 10:25:32 UTC; 75ms ago
+       Docs: man:mariadbd(8)
+             https://mariadb.com/kb/en/library/systemd/
+    Process: 1512 ExecStartPre=/usr/bin/install -m 755 -o mysql -g root -d /var/run/mysqld (code=exited, status=0/SUCCESS)
+    Process: 1513 ExecStartPre=/bin/sh -c systemctl unset-environment _WSREP_START_POSITION (code=exited, status=0/SUCCESS)
+    Process: 1515 ExecStartPre=/bin/sh -c [ ! -e /usr/bin/galera_recovery ] && VAR= ||   VAR=`/usr/bin/galera_recovery`; [ $? -eq 0 ]   && systemctl set-environment _WSREP_START_POSITION=$VAR || exit 1 (code=exited, status=0/SUCCESS)
+    Process: 1555 ExecStartPost=/bin/sh -c systemctl unset-environment _WSREP_START_POSITION (code=exited, status=0/SUCCESS)
+    Process: 1557 ExecStartPost=/etc/mysql/debian-start (code=exited, status=0/SUCCESS)
+   Main PID: 1544 (mariadbd)
+     Status: "Taking your SQL requests now..."
+      Tasks: 17 (limit: 14625)
+     Memory: 61.5M
+        CPU: 801ms
+     CGroup: /system.slice/mariadb.service
+             ├─1544 /usr/sbin/mariadbd
+             ├─1558 /bin/bash /etc/mysql/debian-start
+             ├─1562 /usr/bin/mysql_upgrade --defaults-extra-file=/etc/mysql/debian.cnf --version-check
+             ├─1563 grep -E -v "^(1|@had|ERROR (1051|1054|1060|1061|1146|1347|1348))"
+             ├─1564 logger -p daemon warn -i -t/etc/mysql/debian-start
+             ├─1566 sh -c "'/usr/bin/mariadb' --no-defaults --help 2>&1 > /dev/null "
+             └─1567 /usr/bin/mariadb --no-defaults --help
+
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Note] InnoDB: File './ibtmp1' size is now 12 MB.
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Note] InnoDB: 10.6.23 started; log sequence number 80221; transaction id 96
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Note] Plugin 'FEEDBACK' is disabled.
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Warning] You need to use --log-bin to make --expire-logs-days or --binlog-expire-logs-seconds work.
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Note] InnoDB: Buffer pool(s) load completed at 261127 10:25:32
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Note] Server socket created on IP: '0.0.0.0'.
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: 2026-11-27 10:25:32 0 [Note] /usr/sbin/mariadbd: ready for connections.
+Nov 27 10:25:32 pm07v06 mariadbd[1544]: Version: '10.6.23-MariaDB-0ubuntu0.22.04.1'  socket: '/run/mysqld/mysqld.sock'  port: 3306  Ubuntu 22.04
+Nov 27 10:25:32 pm07v06 systemd[1]: Started MariaDB 10.6.23 database server.
+2026-11-27T10:25:32+00:00 [INFO] service started
+2026-11-27T10:25:33+00:00 [INFO] END result=OK
+2026-11-27T10:30:49+00:00 [INFO] START db=pm07_v06
+Failed to start pm07_no_such_service.service: Unit pm07_no_such_service.service not found.
+2026-11-27T10:30:51+00:00 [ERROR] exit=5
+2026-11-27T10:34:01+00:00 [INFO] START db=pm07_v06
+● mariadb.service - MariaDB 10.6.23 database server
+     Loaded: loaded (/lib/systemd/system/mariadb.service; enabled; vendor preset: enabled)
+     Active: active (running) since Fri 2026-11-27 10:34:05 UTC; 71ms ago
+       Docs: man:mariadbd(8)
+             https://mariadb.com/kb/en/library/systemd/
+    Process: 1690 ExecStartPre=/usr/bin/install -m 755 -o mysql -g root -d /var/run/mysqld (code=exited, status=0/SUCCESS)
+    Process: 1691 ExecStartPre=/bin/sh -c systemctl unset-environment _WSREP_START_POSITION (code=exited, status=0/SUCCESS)
+    Process: 1694 ExecStartPre=/bin/sh -c [ ! -e /usr/bin/galera_recovery ] && VAR= ||   VAR=`/usr/bin/galera_recovery`; [ $? -eq 0 ]   && systemctl set-environment _WSREP_START_POSITION=$VAR || exit 1 (code=exited, status=0/SUCCESS)
+    Process: 1734 ExecStartPost=/bin/sh -c systemctl unset-environment _WSREP_START_POSITION (code=exited, status=0/SUCCESS)
+    Process: 1736 ExecStartPost=/etc/mysql/debian-start (code=exited, status=0/SUCCESS)
+   Main PID: 1723 (mariadbd)
+     Status: "Taking your SQL requests now..."
+      Tasks: 16 (limit: 14625)
+     Memory: 61.3M
+        CPU: 786ms
+     CGroup: /system.slice/mariadb.service
+             ├─1723 /usr/sbin/mariadbd
+             ├─1737 /bin/bash /etc/mysql/debian-start
+             ├─1741 /usr/bin/mysql_upgrade --defaults-extra-file=/etc/mysql/debian.cnf --version-check
+             ├─1742 grep -E -v "^(1|@had|ERROR (1051|1054|1060|1061|1146|1347|1348))"
+             ├─1743 logger -p daemon warn -i -t/etc/mysql/debian-start
+             ├─1745 sh -c "'/usr/bin/mariadb' --no-defaults --help 2>&1 > /dev/null "
+             └─1746 /usr/bin/mariadb --no-defaults --help
+
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: 2026-11-27 10:34:05 0 [Note] InnoDB: 10.6.23 started; log sequence number 80233; transaction id 96
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: 2026-11-27 10:34:05 0 [Note] Plugin 'FEEDBACK' is disabled.
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: 2026-11-27 10:34:05 0 [Note] InnoDB: Loading buffer pool(s) from /var/lib/mysql/ib_buffer_pool
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: 2026-11-27 10:34:05 0 [Warning] You need to use --log-bin to make --expire-logs-days or --binlog-expire-logs-seconds work.
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: 2026-11-27 10:34:05 0 [Note] Server socket created on IP: '0.0.0.0'.
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: 2026-11-27 10:34:05 0 [Note] /usr/sbin/mariadbd: ready for connections.
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: Version: '10.6.23-MariaDB-0ubuntu0.22.04.1'  socket: '/run/mysqld/mysqld.sock'  port: 3306  Ubuntu 22.04
+Nov 27 10:34:05 pm07v06 mariadbd[1723]: 2026-11-27 10:34:05 0 [Note] InnoDB: Buffer pool(s) load completed at 261127 10:34:05
+Nov 27 10:34:05 pm07v06 systemd[1]: Started MariaDB 10.6.23 database server.
+Nov 27 10:34:05 pm07v06 /etc/mysql/debian-start[1738]: Upgrading MySQL tables if necessary.
+2026-11-27T10:34:05+00:00 [INFO] service started
+2026-11-27T10:34:05+00:00 [INFO] END result=OK
+2026-11-27T10:36:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:36:02+00:00 [INFO] service already active
+2026-11-27T10:36:02+00:00 [INFO] END result=OK
+2026-11-27T10:38:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:38:01+00:00 [INFO] service already active
+2026-11-27T10:38:01+00:00 [INFO] END result=OK
+2026-11-27T10:40:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:40:01+00:00 [INFO] service already active
+2026-11-27T10:40:01+00:00 [INFO] END result=OK
+2026-11-27T10:42:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:42:01+00:00 [INFO] service already active
+2026-11-27T10:42:01+00:00 [INFO] END result=OK
+2026-11-27T10:44:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:44:01+00:00 [INFO] service already active
+2026-11-27T10:44:01+00:00 [INFO] END result=OK
+2026-11-27T10:45:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:45:01+00:00 [INFO] service already active
+2026-11-27T10:45:01+00:00 [INFO] END result=OK
+2026-11-27T10:50:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:50:01+00:00 [INFO] service already active
+2026-11-27T10:50:01+00:00 [INFO] END result=OK
+2026-11-27T10:50:06+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:50:06+00:00 [INFO] service already active
+2026-11-27T10:50:06+00:00 [INFO] elapsed_ms=78
+2026-11-27T10:50:06+00:00 [INFO] END result=OK
+2026-11-27T10:50:11+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:50:12+00:00 [INFO] service already active
+2026-11-27T10:50:12+00:00 [INFO] elapsed_ms=1114
+2026-11-27T10:50:12+00:00 [INFO] END result=OK
+2026-11-27T10:55:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T10:55:01+00:00 [INFO] service already active
+2026-11-27T10:55:01+00:00 [INFO] END result=OK
+2026-11-27T11:00:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:00:01+00:00 [INFO] service already active
+2026-11-27T11:00:01+00:00 [INFO] END result=OK
+2026-11-27T11:05:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:05:01+00:00 [INFO] service already active
+2026-11-27T11:05:01+00:00 [INFO] END result=OK
+2026-11-27T11:10:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:10:01+00:00 [INFO] service already active
+2026-11-27T11:10:01+00:00 [INFO] END result=OK
+2026-11-27T11:15:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:15:01+00:00 [INFO] service already active
+2026-11-27T11:15:01+00:00 [INFO] END result=OK
+2026-11-27T11:20:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:20:01+00:00 [INFO] service already active
+2026-11-27T11:20:01+00:00 [INFO] END result=OK
+2026-11-27T11:25:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:25:02+00:00 [INFO] service already active
+2026-11-27T11:25:02+00:00 [INFO] END result=OK
+2026-11-27T11:30:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:30:01+00:00 [INFO] service already active
+2026-11-27T11:30:01+00:00 [INFO] END result=OK
+2026-11-27T11:35:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:35:01+00:00 [INFO] service already active
+2026-11-27T11:35:01+00:00 [INFO] END result=OK
+2026-11-27T11:40:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:40:01+00:00 [INFO] service already active
+2026-11-27T11:40:01+00:00 [INFO] END result=OK
+2026-11-27T11:45:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:45:01+00:00 [INFO] service already active
+2026-11-27T11:45:01+00:00 [INFO] END result=OK
+2026-11-27T11:50:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:50:01+00:00 [INFO] service already active
+2026-11-27T11:50:01+00:00 [INFO] END result=OK
+2026-11-27T11:55:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T11:55:01+00:00 [INFO] service already active
+2026-11-27T11:55:01+00:00 [INFO] END result=OK
+2026-11-27T12:00:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:00:01+00:00 [INFO] service already active
+2026-11-27T12:00:01+00:00 [INFO] END result=OK
+2026-11-27T12:05:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:05:01+00:00 [INFO] service already active
+2026-11-27T12:05:01+00:00 [INFO] END result=OK
+2026-11-27T12:10:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:10:01+00:00 [INFO] service already active
+2026-11-27T12:10:01+00:00 [INFO] END result=OK
+2026-11-27T12:15:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:15:01+00:00 [INFO] service already active
+2026-11-27T12:15:01+00:00 [INFO] END result=OK
+2026-11-27T12:20:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:20:01+00:00 [INFO] service already active
+2026-11-27T12:20:01+00:00 [INFO] END result=OK
+2026-11-27T12:25:02+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:25:02+00:00 [INFO] service already active
+2026-11-27T12:25:02+00:00 [INFO] END result=OK
+2026-11-27T12:30:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:30:01+00:00 [INFO] service already active
+2026-11-27T12:30:01+00:00 [INFO] END result=OK
+2026-11-27T12:35:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:35:01+00:00 [INFO] service already active
+2026-11-27T12:35:01+00:00 [INFO] END result=OK
+2026-11-27T12:40:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:40:01+00:00 [INFO] service already active
+2026-11-27T12:40:01+00:00 [INFO] END result=OK
+2026-11-27T12:45:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:45:01+00:00 [INFO] service already active
+2026-11-27T12:45:01+00:00 [INFO] END result=OK
+2026-11-27T12:50:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:50:01+00:00 [INFO] service already active
+2026-11-27T12:50:01+00:00 [INFO] END result=OK
+2026-11-27T12:55:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T12:55:01+00:00 [INFO] service already active
+2026-11-27T12:55:01+00:00 [INFO] END result=OK
+2026-11-27T13:00:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:00:01+00:00 [INFO] service already active
+2026-11-27T13:00:01+00:00 [INFO] END result=OK
+2026-11-27T13:05:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:05:02+00:00 [INFO] service already active
+2026-11-27T13:05:02+00:00 [INFO] END result=OK
+2026-11-27T13:10:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:10:01+00:00 [INFO] service already active
+2026-11-27T13:10:01+00:00 [INFO] END result=OK
+2026-11-27T13:15:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:15:01+00:00 [INFO] service already active
+2026-11-27T13:15:01+00:00 [INFO] END result=OK
+2026-11-27T13:20:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:20:01+00:00 [INFO] service already active
+2026-11-27T13:20:01+00:00 [INFO] END result=OK
+2026-11-27T13:25:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:25:01+00:00 [INFO] service already active
+2026-11-27T13:25:01+00:00 [INFO] END result=OK
+2026-11-27T13:30:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:30:01+00:00 [INFO] service already active
+2026-11-27T13:30:01+00:00 [INFO] END result=OK
+2026-11-27T13:35:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:35:01+00:00 [INFO] service already active
+2026-11-27T13:35:01+00:00 [INFO] END result=OK
+2026-11-27T13:40:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:40:01+00:00 [INFO] service already active
+2026-11-27T13:40:01+00:00 [INFO] END result=OK
+2026-11-27T13:45:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:45:01+00:00 [INFO] service already active
+2026-11-27T13:45:01+00:00 [INFO] END result=OK
+2026-11-27T13:50:02+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:50:02+00:00 [INFO] service already active
+2026-11-27T13:50:02+00:00 [INFO] END result=OK
+2026-11-27T13:55:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T13:55:01+00:00 [INFO] service already active
+2026-11-27T13:55:01+00:00 [INFO] END result=OK
+2026-11-27T14:00:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:00:01+00:00 [INFO] service already active
+2026-11-27T14:00:01+00:00 [INFO] END result=OK
+2026-11-27T14:05:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:05:01+00:00 [INFO] service already active
+2026-11-27T14:05:01+00:00 [INFO] END result=OK
+2026-11-27T14:10:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:10:01+00:00 [INFO] service already active
+2026-11-27T14:10:01+00:00 [INFO] END result=OK
+2026-11-27T14:15:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:15:01+00:00 [INFO] service already active
+2026-11-27T14:15:01+00:00 [INFO] END result=OK
+2026-11-27T14:20:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:20:01+00:00 [INFO] service already active
+2026-11-27T14:20:01+00:00 [INFO] END result=OK
+2026-11-27T14:25:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:25:01+00:00 [INFO] service already active
+2026-11-27T14:25:01+00:00 [INFO] END result=OK
+2026-11-27T14:30:02+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:30:02+00:00 [INFO] service already active
+2026-11-27T14:30:02+00:00 [INFO] END result=OK
+2026-11-27T14:35:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:35:01+00:00 [INFO] service already active
+2026-11-27T14:35:01+00:00 [INFO] END result=OK
+2026-11-27T14:40:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:40:01+00:00 [INFO] service already active
+2026-11-27T14:40:01+00:00 [INFO] END result=OK
+2026-11-27T14:45:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:45:01+00:00 [INFO] service already active
+2026-11-27T14:45:01+00:00 [INFO] END result=OK
+2026-11-27T14:50:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:50:01+00:00 [INFO] service already active
+2026-11-27T14:50:01+00:00 [INFO] END result=OK
+2026-11-27T14:55:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T14:55:01+00:00 [INFO] service already active
+2026-11-27T14:55:01+00:00 [INFO] END result=OK
+2026-11-27T15:00:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:00:01+00:00 [INFO] service already active
+2026-11-27T15:00:01+00:00 [INFO] END result=OK
+2026-11-27T15:05:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:05:01+00:00 [INFO] service already active
+2026-11-27T15:05:01+00:00 [INFO] END result=OK
+2026-11-27T15:10:02+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:10:02+00:00 [INFO] service already active
+2026-11-27T15:10:02+00:00 [INFO] END result=OK
+2026-11-27T15:15:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:15:01+00:00 [INFO] service already active
+2026-11-27T15:15:01+00:00 [INFO] END result=OK
+2026-11-27T15:20:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:20:01+00:00 [INFO] service already active
+2026-11-27T15:20:01+00:00 [INFO] END result=OK
+2026-11-27T15:25:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:25:01+00:00 [INFO] service already active
+2026-11-27T15:25:01+00:00 [INFO] END result=OK
+2026-11-27T15:30:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:30:01+00:00 [INFO] service already active
+2026-11-27T15:30:01+00:00 [INFO] END result=OK
+2026-11-27T15:35:01+00:00 [INFO] START db=pm07_v06
+2026-11-27T15:35:01+00:00 [INFO] service already active
+2026-11-27T15:35:01+00:00 [INFO] END result=OK
+2026-11-27T19:35:02+00:00 [INFO] START db=pm07_v06
+2026-11-27T19:35:02+00:00 [INFO] service already active
+2026-11-27T19:35:02+00:00 [INFO] END result=OK
+2026-11-27T19:36:20+00:00 [INFO] START db=pm07_v06
+2026-11-27T19:36:20+00:00 [INFO] service already active
+2026-11-27T19:36:20+00:00 [INFO] elapsed_ms=37
+2026-11-27T19:36:20+00:00 [INFO] END result=OK
